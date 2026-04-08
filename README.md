@@ -4,12 +4,12 @@ Expense Tracker Web Application
 
 2. Problem Statement
 
-This web application registered what user bought with 5 elements(date, title, category, amount, and description). Only description is nullable.
-The total expenses can be seen easily based on the scope (day, month, year) that user has applied.
-user can select the specific day, month, and year.
-user can edit and delete the added items.
-Expense details and category summary can be seen easily in overview section. In category summary section, user can the percentages for each category.
-user can see trends in daily, monthly, and yearly expenditure
+This web application allows users to register what users bought with 5 elements(date, title, category, amount, and description). Only description is nullable.
+The total expenses can be seen easily based on the scope (day, month, year) that users has applied.
+users can select the specific day, month, and year.
+users can edit and delete the added items.
+Expense details and category summary can be seen easily in overview section. In category summary section, users can the percentages for each category.
+users can see trends in daily, monthly, and yearly expenditure
 
 
 3. Technical Stack
